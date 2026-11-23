@@ -1,4 +1,4 @@
-Youtube link to learn basics of TSCM
+Youtube links to learn basics of TSCM from Charlie Taylor
 
 * [Chapter 1 - Introduction Industrial Espionage & Eavesdropping Video - Red Balloon](https://www.youtube.com/watch?v=TJ_Um6XjMfQ)
 * [Chapter 2 - Industrial & Corporate Espionage Issues - Red Balloon](https://www.youtube.com/watch?v=6QKWrfavRRQ)
