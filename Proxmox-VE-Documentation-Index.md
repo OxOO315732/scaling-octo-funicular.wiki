@@ -2,9 +2,13 @@ Proxmox technology allows users to create virtual machines and containers. This 
 
 It supports hardware-assisted virtualization, which allows virtual machines to run with near-native performance, as if they were running on physical hardware. This is much more efficient than traditional software-based hardware emulation.
 
-KVM: Provides hardware-assisted virtualization using CPU technologies such as Intel VT-x or AMD-V.
-LXC: Provides OS-level containerization by sharing the host's Linux kernel.
-Proxmox VE: Combines KVM and LXC, allowing you to manage both virtual machines and containers through one platform.
+- KVM: Provides hardware-assisted virtualization using CPU technologies such as Intel VT-x or AMD-V.
+- LXC: Provides OS-level containerization by sharing the host's Linux kernel.
+- Proxmox VE: Combines KVM and LXC, allowing you to manage both virtual machines and containers through one platform.
+
+
+***
+
 
 * [Introduction](https://pve.proxmox.com/pve-docs/chapter-pve-intro.html)
 * [Installing Proxmox VE](https://pve.proxmox.com/pve-docs/chapter-pve-installation.html)
