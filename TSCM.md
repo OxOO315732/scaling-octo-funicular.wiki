@@ -17,3 +17,5 @@ Youtube links to learn basics of TSCM from Charlie Taylor
 * [Chapter 10 - part 1 - Finding a TSCM Service - The Red Balloon - A video about eavesdropping](https://www.youtube.com/watch?v=n08jbr5eD1c)
 * [Chapter 10 - part 2 - Finding a TSCM Service - The Red Balloon](https://www.youtube.com/watch?v=WBpoJ0uO_Wc)
 * [Chapter 11 - part 1 - The Red Balloon - Electronic Eavesdropping Informational Video](https://www.youtube.com/watch?v=RjwgnBApECY)
+* [Chapter 11 - part 2 - Eavesdropping and Legal Issues - The Red Balloon](https://www.youtube.com/watch?v=KyClg3Uoh70)
+* []
