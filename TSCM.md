@@ -1,3 +1,7 @@
+While working on this project, I was introduced to Technical Surveillance Countermeasures (TSCM), a field I initially had no experience in. After receiving the documentation from my supervisor, I independently studied the subject and rapidly developed my knowledge.
+
+Within one month, I gained a solid understanding of TSCM principles, inspection methodologies, and equipment operation. My objective was not simply to learn how to operate the tools, but to understand the underlying technical principles, why each procedure was necessary, where to conduct inspections, and how to identify potential technical surveillance threats and hidden devices.
+
 Youtube links to learn basics of TSCM from Charlie Taylor
 
 * [Chapter 1 - Introduction Industrial Espionage & Eavesdropping Video - Red Balloon](https://www.youtube.com/watch?v=TJ_Um6XjMfQ)
