@@ -1,1 +1,1 @@
-AI
+[Open WebUI](https://docs.openwebui.com/)
