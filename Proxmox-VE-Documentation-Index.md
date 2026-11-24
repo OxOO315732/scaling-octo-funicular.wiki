@@ -13,3 +13,7 @@ It supports hardware-assisted virtualization, which allows virtual machines to r
 * [Introduction](https://pve.proxmox.com/pve-docs/chapter-pve-intro.html)
 * [Installing Proxmox VE](https://pve.proxmox.com/pve-docs/chapter-pve-installation.html)
 * [Host System Administration](https://pve.proxmox.com/pve-docs/chapter-sysadmin.html)
+
+| Command | Description | Links |
+| -------- | -------- | -------- | 
+| lscpu    | display information about the CPU architecture | [link](https://man7.org/linux/man-pages/man1/lscpu.1.html)
