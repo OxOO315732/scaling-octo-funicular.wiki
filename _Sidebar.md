@@ -1,2 +1,2 @@
 Artificial Intelligence
-* [text](url)
+* [text](https://github.com/OxOO315732/scaling-octo-funicular/wiki/AI)
