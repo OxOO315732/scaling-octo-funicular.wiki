@@ -1,2 +1,2 @@
 Artificial Intelligence
-* [Open ](https://github.com/OxOO315732/scaling-octo-funicular/wiki/AI)
+* [Open WebUI](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Open-WebUI)
