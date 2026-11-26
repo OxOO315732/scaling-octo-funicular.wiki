@@ -30,3 +30,5 @@ Understanding the methodology should always come before learning how to operate 
 TSCM is heavily dependent on understanding the methodology, because the equipment is only a means of carrying out specific inspection procedures. Different tools may serve different purposes, but once you understand the underlying principles, learning how to operate each device and knowing when and where to use it becomes much easier.
 
 In my case, the equipment includes the K18 Advanced Detector, BugHunter Pro, ST-500, ST-301, NR-2000, and GW-108S(Anti-dron).
+
+- [Manual K18 Advanced Detector](https://m.media-amazon.com/images/I/91o7pv2mLBL.pdf?ref=dp_product_quick_view)
