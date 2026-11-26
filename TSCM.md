@@ -23,3 +23,10 @@ Youtube links to learn basics of TSCM from Charlie Taylor
 * [Chapter 11 - part 1 - The Red Balloon - Electronic Eavesdropping Informational Video](https://www.youtube.com/watch?v=RjwgnBApECY)
 * [Chapter 11 - part 2 - Eavesdropping and Legal Issues - The Red Balloon](https://www.youtube.com/watch?v=KyClg3Uoh70)
 * [Chapter 12 - Conclusion - The Red Balloon - Electronic Eavesdropping Informational Video](https://www.youtube.com/watch?v=oIeaixiblnU)
+
+
+Understanding the methodology should always come before learning how to operate the tools. When I first started, I was given the equipment without any explanation of the underlying methodology. As a result, I struggled to understand what I was doing, why I was using a particular tool, and when it was appropriate to use it.
+
+TSCM is heavily dependent on understanding the methodology, because the equipment is only a means of carrying out specific inspection procedures. Different tools may serve different purposes, but once you understand the underlying principles, learning how to operate each device and knowing when and where to use it becomes much easier.
+
+In my case, the equipment includes the K18 Advanced Detector, BugHunter Pro, ST-500, ST-301, NR-2000, and GW-108S(Anti-dron).
