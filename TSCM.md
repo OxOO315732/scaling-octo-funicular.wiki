@@ -38,3 +38,5 @@ By using it as a signal source during controlled testing, we can observe how the
 [Manual K18 Advanced Detector](https://m.media-amazon.com/images/I/91o7pv2mLBL.pdf?ref=dp_product_quick_view) - The K18 tool detects magnetic fields, RF signals, and hidden cameras. It's a useful device for detecting potential surveillance equipment and hidden spying devices.
 
 [BugHunter Pro]() - The Bug Hunter helps detect various wireless signals and devices, including RF signals, cellular signals (2G, 3G, 4G, and 5G), GPS, analog transmissions, and signal jammers. It is designed for close-range signal detection.
+
+[ST-500]() - The Piranha helps detect mobile and cellular signals, infrared (IR) and RF signals. It also supports wired connection testing, electrical outlet inspection, and network cable checking.
