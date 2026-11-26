@@ -40,3 +40,5 @@ By using it as a signal source during controlled testing, we can observe how the
 [BugHunter Pro](https://github.com/OxOO315732/scaling-octo-funicular/tree/main/Books/TSCM) - The Bug Hunter helps detect various wireless signals and devices, including RF signals, cellular signals (2G, 3G, 4G, and 5G), GPS, analog transmissions, and signal jammers. It is designed for close-range signal detection.
 
 [ST-500](https://github.com/OxOO315732/scaling-octo-funicular/tree/main/Books/TSCM) - The Piranha helps detect mobile and cellular signals, infrared (IR) and RF signals. It also supports wired connection testing, electrical outlet inspection, and network cable checking.
+
+[ST-301](https://github.com/OxOO315732/scaling-octo-funicular/tree/main/Books/TSCM) - The Spider helps detect hidden surveillance devices in electrical wiring, network cables, and TV cables. It also includes a nonlinear junction detector (NLJD) and a reflectometer for identifying suspicious devices and analyzing cable connections.
