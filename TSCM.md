@@ -46,3 +46,7 @@ By using it as a signal source during controlled testing, we can observe how the
 [Manual NR-2000](https://github.com/OxOO315732/scaling-octo-funicular/tree/main/Books/TSCM) - The NR-2000 Nonlinear Junction Detector (NLJD) is designed to detect hidden electronic devices concealed inside walls, wooden structures, and wiring, regardless of whether they are powered on or off.
 
 [Manual GW-108S](https://www.autelpilot.com/blogs/skyfend/top-3-anti-drone-guns-with-displays-in-2023?utm_source=chatgpt.com) - This anti-drone UAV jammer is simple and straightforward to use. Select the desired frequency and point it toward the drone. In my case, it's useful for observing jamming effects and identifying different signals.
+
+I couldn't find any good resources on YouTube to learn how to use the equipment. Most videos only cover basic operation and don't provide much practical knowledge. So, I started reading the manuals. They turned out to be clear, informative, and easy to understand.
+
+Sometimes, LLMs struggle to explain things in a structured, educational way. They don't always provide a clear learning path or proper user guidance. However, the manuals explain the methodology behind each use case, including how to find hidden devices and detect different signals. What I particularly like is that each manual explains not only how to use the equipment, but also why each method works.
