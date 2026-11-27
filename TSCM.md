@@ -44,3 +44,5 @@ By using it as a signal source during controlled testing, we can observe how the
 [Manual ST-301](https://github.com/OxOO315732/scaling-octo-funicular/tree/main/Books/TSCM) - The Spider helps detect hidden surveillance devices in electrical wiring, network cables, and TV cables. It also includes a nonlinear junction detector (NLJD) and a reflectometer for identifying suspicious devices and analyzing cable connections.
 
 [Manual NR-2000](https://github.com/OxOO315732/scaling-octo-funicular/tree/main/Books/TSCM) - The NR-2000 Nonlinear Junction Detector (NLJD) is designed to detect hidden electronic devices concealed inside walls, wooden structures, and wiring, regardless of whether they are powered on or off.
+
+[Manual GW-108S](https://www.autelpilot.com/blogs/skyfend/top-3-anti-drone-guns-with-displays-in-2023?utm_source=chatgpt.com) - This anti-drone UAV jammer is simple and straightforward to use. Select the desired frequency and point it toward the drone. In my case, it's useful for observing jamming effects and identifying different signals.
