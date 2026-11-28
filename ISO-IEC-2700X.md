@@ -4,4 +4,4 @@ This isn't technical, but it concerns information security standards. Without un
 
 | Standard | Subject | Links |
 | --- | --- | --- |
-| ISO 27000 | ISMS overview and vocabulary | [ISO 27000](https://www.iso.org/search.html?PROD_isoorg_en%5Bquery%5D=ISO%2FIEC%2027000) |
+| ISO 27000 | ISMS overview and vocabulary | [ISO 27000](https://www.iso.org/search.html?q=ISO%2FIEC+27000&utm_source=chatgpt.com) |
