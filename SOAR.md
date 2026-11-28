@@ -27,11 +27,11 @@ The operator could then review a clearly structured report with different availa
 This was one of my biggest achievements because I managed to connect SIEM, SOAR, NGFW, and local AI into a single automated workflow.
 
 
-IBM QRadar SOAR Guide from the IR Gurus
+IBM QRadar SOAR Guide from The IR Gurus
 - [IBM QRadar SOAR Installtion](https://www.youtube.com/watch?v=APiRu3ME1D8)
 - [IBM QRadar AppHost Installtion](https://www.youtube.com/watch?v=BPBI9ZwBAmg)
 
-Build Application for IBM QRadar SOAR Guide
+Build Application for IBM QRadar SOAR Guide from The IR Gurus
 - [IBM SOAR - App Builder 101: Inside SOAR](https://www.youtube.com/watch?v=Vt-Z5oSXnTA)
 - [IBM SOAR - App Builder 201: Python Setup and API Access ](https://www.youtube.com/watch?v=rRjysxbXuRE)
 - [IBM SOAR - App Builder 301: Setting Up A Dev Environment and Starting an App](https://www.youtube.com/watch?v=RoYF5RsIBiw)
