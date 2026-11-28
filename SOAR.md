@@ -37,4 +37,7 @@ Build Application for IBM QRadar SOAR Guide
 - [IBM SOAR - App Builder 301: Setting Up A Dev Environment and Starting an App](https://www.youtube.com/watch?v=RoYF5RsIBiw)
 - [IBM SOAR - App Builder 302: Building, Testing, and Deploying an App](https://www.youtube.com/watch?v=Gkk3af0hCq0)
 
+Official Documentation of IBM QRadar SOAR
+- [Welcome](https://www.ibm.com/docs/en/sqsp/51.0.0)
+- [IBM Security QRadar SOAR Platform documentation and resources](https://www.ibm.com/docs/en/sqsp/51.0.0?topic=security-qradar-soar-platform-documentation-resources)
 
