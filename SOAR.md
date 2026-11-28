@@ -34,7 +34,7 @@ IBM QRadar SOAR Guide from the IR Gurus
 Build Application for IBM QRadar SOAR Guide
 - [IBM SOAR - App Builder 101: Inside SOAR](https://www.youtube.com/watch?v=Vt-Z5oSXnTA)
 - [IBM SOAR - App Builder 201: Python Setup and API Access ](https://www.youtube.com/watch?v=rRjysxbXuRE)
-- []()
-- []()
+- [IBM SOAR - App Builder 301: Setting Up A Dev Environment and Starting an App](https://www.youtube.com/watch?v=RoYF5RsIBiw)
+- [IBM SOAR - App Builder 302: Building, Testing, and Deploying an App](https://www.youtube.com/watch?v=Gkk3af0hCq0)
 
 
