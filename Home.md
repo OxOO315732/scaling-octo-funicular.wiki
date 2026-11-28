@@ -3,4 +3,4 @@
 | --- | --- | --- |
 | [Open WebUI](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Open-WebUI) | [Proxmox VE](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Proxmox) | [TSCM](https://github.com/OxOO315732/scaling-octo-funicular/wiki/TSCM) |
 |  |  | [Antivirus](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Antivirus) |
-
+|  |  | [SOAR]
