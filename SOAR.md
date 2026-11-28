@@ -25,3 +25,10 @@ The operator could then review a clearly structured report with different availa
 - Removing an IP address from the blacklist.
 - Performing additional incident response actions.
 This was one of my biggest achievements because I managed to connect SIEM, SOAR, NGFW, and local AI into a single automated workflow.
+
+
+IBM QRadar SOAR Guide from the IR Gurus
+- [IBM QRadar SOAR Installtion](https://www.youtube.com/watch?v=APiRu3ME1D8)
+- [IBM QRadar AppHost Installtion](https://www.youtube.com/watch?v=BPBI9ZwBAmg)
+
+
