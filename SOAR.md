@@ -23,6 +23,5 @@ I developed an integration that collected SIEM logs and sent them to our local A
 The operator could then review a clearly structured report with different available actions, such as:
 - Blocking an IP address.
 - Removing an IP address from the blacklist.
-- Sending email notifications.
 - Performing additional incident response actions.
 This was one of my biggest achievements because I managed to connect SIEM, SOAR, NGFW, and local AI into a single automated workflow.
