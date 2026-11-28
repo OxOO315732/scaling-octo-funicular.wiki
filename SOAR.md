@@ -1,1 +1,28 @@
-SOAR
+While I was working as an Information Security Operator, my supervisor assigned me a task to implement automation using SOAR.
+
+SOAR had been sitting unused in our organization for two years. Nobody knew how to use it properly, and everything was a mess, so I decided to take responsibility and start working on it.
+
+The first thing I noticed was the amount of visual noise in the interface. From a UI/UX perspective, there were too many unnecessary elements that operators didn't actually use. The interface was confusing, and it made everyday work more difficult. So, I started by redesigning the interface to make it cleaner and easier to use.
+
+After that, I began working with AppHost and the Application Exchange, learning how to create custom applications for SOAR playbooks.
+
+At that time, an Indian vendor quoted $10,000 for developing a relatively simple application. I thought, "What the hell? I'm not going to pay that much money for something I can learn to build myself."
+
+So, I started learning how to develop custom applications for SOAR playbooks. This is an extremely important capability because custom applications allow you to integrate APIs, communicate using different protocols, and connect SOAR with external systems and services.
+
+My first project was a Telegram notification integration. It wasn't particularly useful for our organization, but it was a great proof of concept. It helped me understand that I could develop my own applications and integrate them into SOAR.
+
+My next project was much more interesting: connecting to a Next-Generation Firewall (NGFW) through SSH and automatically adding IP addresses to its blacklist. Everyone was surprised that this was possible.
+
+After that, I started creating video tutorials and documentation for myself and my colleagues so they could learn how to use these tools and reproduce what I had developed. Everyone was happy because we were finally able to automate tasks, generate reports, and perform different actions on security incidents.
+
+I continued developing more projects, but the biggest one was integrating SOAR with a local AI model.
+
+I developed an integration that collected SIEM logs and sent them to our local AI model for analysis. The AI processed the logs, generated an incident report, and returned it to SOAR.
+
+The operator could then review a clearly structured report with different available actions, such as:
+- Blocking an IP address.
+- Removing an IP address from the blacklist.
+- Sending email notifications.
+- Performing additional incident response actions.
+This was one of my biggest achievements because I managed to connect SIEM, SOAR, NGFW, and local AI into a single automated workflow.
