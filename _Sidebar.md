@@ -6,3 +6,4 @@ Cloud Infrastructure
 
 Information Security
 * [TSCM](https://github.com/OxOO315732/scaling-octo-funicular/wiki/TSCM)
+* [SOAR]()
