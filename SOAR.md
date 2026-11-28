@@ -26,6 +26,23 @@ The operator could then review a clearly structured report with different availa
 - Performing additional incident response actions.
 This was one of my biggest achievements because I managed to connect SIEM, SOAR, NGFW, and local AI into a single automated workflow.
 
+What actually is SOAR?
+
+SOAR stands for Security Orchestration, Automation, and Response. It is a security incident response and automation platform that handles tasks you don't want to perform manually.
+
+For example, imagine that you receive a security incident and need to block a malicious IP address.
+
+With SOAR, you can create an incident and configure an automated playbook. Once the incident meets the required conditions, SOAR can automatically send a command to your Next-Generation Firewall (NGFW) to block the malicious IP address.
+
+Alternatively, you can manually open the incident in SOAR and simply click the "Block IP Address" action.
+
+Without a SOAR platform in your organization, you would have to:
+1. Identify the malicious IP address.
+2. Contact the network or firewall administrator.
+3. Ask them to block the specific IP address.
+4. Wait for them to access the NGFW management interface.
+5. Manually add the IP address to the firewall's blocking rules.
+SOAR simplifies this entire process by integrating security tools and automating repetitive tasks. This saves time, reduces human error, and allows security analysts to focus on more important investigations.
 
 IBM QRadar SOAR Guide from The IR Gurus
 - [IBM QRadar SOAR Installtion](https://www.youtube.com/watch?v=APiRu3ME1D8)
