@@ -37,7 +37,11 @@ Build Application for IBM QRadar SOAR Guide
 - [IBM SOAR - App Builder 301: Setting Up A Dev Environment and Starting an App](https://www.youtube.com/watch?v=RoYF5RsIBiw)
 - [IBM SOAR - App Builder 302: Building, Testing, and Deploying an App](https://www.youtube.com/watch?v=Gkk3af0hCq0)
 
-Official resilent
+Links for Apps development
+- [IBM SOAR Resilient Circuits Framework](https://pypi.org/project/resilient-circuits/51.0.9.2/)
+- [IBM SOAR Python Libraries](https://ibmresilient.github.io/resilient-python-api/)
+- [IBM Application Exchange](https://apps.xforce.ibmcloud.com/)
+- [IBM SOAR official GitHub](https://github.com/ibmresilient)
 
 Official Documentation of IBM QRadar SOAR
 - [Welcome](https://www.ibm.com/docs/en/sqsp/51.0.0)
