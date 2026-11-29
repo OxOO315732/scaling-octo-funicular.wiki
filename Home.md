@@ -11,4 +11,4 @@ Projects
 
 | Title | Description |
 | --- | --- |
-| [Enterprise AI Security Gateway](url) | A centralized and secure AI platform that provides employees with access to multiple AI models through Open WebUI. All requests are routed through Apache APISIX, where traffic is monitored and sensitive information is detected and masked to prevent corporate data leakage while enabling safe AI adoption. |
+| [Enterprise AI Security Gateway](https://github.com/OxOO315732/legendary-funicular) | A centralized and secure AI platform that provides employees with access to multiple AI models through Open WebUI. All requests are routed through Apache APISIX, where traffic is monitored and sensitive information is detected and masked to prevent corporate data leakage while enabling safe AI adoption. |
