@@ -13,6 +13,7 @@ It supports hardware-assisted virtualization, which allows virtual machines to r
 * [Introduction](https://pve.proxmox.com/pve-docs/chapter-pve-intro.html)
 * [Installing Proxmox VE](https://pve.proxmox.com/pve-docs/chapter-pve-installation.html)
 * [Host System Administration](https://pve.proxmox.com/pve-docs/chapter-sysadmin.html)
+* [Graphical User Interface](https://pve.proxmox.com/pve-docs/chapter-pve-gui.html)
 
 
 ***
