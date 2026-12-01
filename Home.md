@@ -7,6 +7,8 @@
 |  |  | [Antivirus](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Antivirus) |  |  |
 |  |  | [PAM]() |  |  |
 
+
+Cybersecurity Governance, Risk Management & Compliance (GRC)
 - [NIST Cyber Security Framework](https://www.nist.gov/cyberframework?utm_source=chatgpt.com)
 - [ISO/IEC 2700X](https://github.com/OxOO315732/scaling-octo-funicular/wiki/ISO-IEC-2700X)
 - [PCI DSS](https://www.pcisecuritystandards.org/document_library/?utm_source=chatgpt.com)
