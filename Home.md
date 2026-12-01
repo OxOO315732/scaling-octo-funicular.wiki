@@ -11,7 +11,9 @@
 [Cybersecurity Governance, Risk Management & Compliance (GRC)](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Cybersecurity-Governance,-Risk-Management-&-Compliance-(GRC))
 
 
-Projects
+These personal projects are part of my continuous learning journey in Information Security. My goal is to develop practical skills by working on real-world scenarios, addressing common challenges in corporate environments, and implementing solutions that meet actual business and security requirements.
+
+Each project focuses on practical applications, industry standards, and solutions that can be demonstrated and presented in a corporate environment.
 
 | Title | Description |
 | --- | --- |
