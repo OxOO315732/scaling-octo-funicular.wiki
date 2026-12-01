@@ -1,6 +1,3 @@
-Cybersecurity Governance, Risk Management & Compliance (GRC)
-
-
 | Cybersecurity frameworks | International standards | Industry standards and compliance | Laws and regulations |
 | --- | --- | --- | --- |
 | NIST CSF | ISO/IEC 27000 family | PCI DSS | Kazakhstan Cybersecurity Law |
