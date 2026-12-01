@@ -2,7 +2,7 @@
 | [Artificial Intelligence](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Artificial-Intelligence) | [Cloud Infrastructure](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Cloud-infrastructure) | [Information Security](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Information-Security) | Network Engineering | System Administration |
 | --- | --- | --- | --- | --- |
 | [Open WebUI](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Open-WebUI) | [Proxmox VE](https://github.com/OxOO315732/scaling-octo-funicular/wiki/proxmox-ve) | [SIEM](https://github.com/OxOO315732/scaling-octo-funicular/wiki/SIEM) | [Apache APISIX]() | [Active Directory](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Active-Directory) |
-|  | [Docker](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Docker) | [SOAR](https://github.com/OxOO315732/scaling-octo-funicular/wiki/SOAR) |  | [GitLab]() |
+| [LM Studio]() | [Docker](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Docker) | [SOAR](https://github.com/OxOO315732/scaling-octo-funicular/wiki/SOAR) |  | [GitLab]() |
 |  |  | [TSCM](https://github.com/OxOO315732/scaling-octo-funicular/wiki/TSCM) |  | [GLPI]() | 
 |  |  | [Antivirus](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Antivirus) |  |  |
 |  |  | [PAM]() |  |  |
