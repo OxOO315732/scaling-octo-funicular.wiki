@@ -3,7 +3,7 @@ Cybersecurity Governance, Risk Management & Compliance (GRC)
 
 | Cybersecurity frameworks | International standards | Industry standards and compliance | Laws and regulations |
 | --- | --- | --- | --- |
-| [NIST CSF] | [ISO/IEC 27000 family] | [PCI DSS] | [Kazakhstan Cybersecurity Law] |
+| NIST CSF | ISO/IEC 27000 family | PCI DSS | Kazakhstan Cybersecurity Law |
 | CIS Controls |  | SOC 2 | GDPR (European Union) |
 | MITRE ATT&CK (knowledge base, not a governance framework) |  | SWIFT Customer Security Controls Framework | NIS2 (European Union) |
 
