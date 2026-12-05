@@ -15,6 +15,7 @@ It supports hardware-assisted virtualization, which allows virtual machines to r
 * [Host System Administration](https://pve.proxmox.com/pve-docs/chapter-sysadmin.html)
 * [Graphical User Interface](https://pve.proxmox.com/pve-docs/chapter-pve-gui.html)
 * [Cluster Manager](https://pve.proxmox.com/pve-docs/chapter-pvecm.html)
+* [Proxmox Cluster File System (pmxcfs)](https://pve.proxmox.com/pve-docs/chapter-pmxcfs.html)
 
 
 ***
