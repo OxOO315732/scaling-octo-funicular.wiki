@@ -53,5 +53,14 @@ I couldn't find any good resources on YouTube to learn how to use the equipment.
 
 Sometimes, LLMs struggle to explain things in a structured, educational way. They don't always provide a clear learning path or proper user guidance. However, the manuals explain the methodology behind each use case, including how to find hidden devices and detect different signals. What I particularly like is that each manual explains not only how to use the equipment, but also why each method works.
 
+These tools are used to detect and locate hidden electronic devices, ranging from small trackers to larger wireless equipment, by analyzing Wi‑Fi, Bluetooth, and other radio frequency (RF) signals.
 
-
+| Tool | Detects | Good For |
+| --- | --- | --- |
+| WiFi Analyzer | Wi‑Fi networks (2.4/5/6 GHz) | Finding rogue access points, signal strength, channel conflicts |
+| Fing | Devices on your network | Discovering unknown devices connected to Wi‑Fi |
+| nRF Connect | Bluetooth Low Energy (BLE) devices | Finding AirTags, BLE beacons, smart trackers, sensors |
+| BLE Scanner | BLE devices | Tracking nearby Bluetooth advertisements |
+| WiGLE WiFi | Wi‑Fi and BLE mapping | Site surveys and wireless reconnaissance |
+| NetSpot | Wi‑Fi analysis | Signal coverage and dead-zone detection |
+| Network Cell Info | Cellular signals | LTE/5G signal analysis |
