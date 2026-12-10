@@ -66,3 +66,11 @@ These tools are used to detect and locate hidden electronic devices, ranging fro
 | Network Cell Info | Cellular signals | LTE/5G signal analysis |
 
 The effective use of these tools requires technical knowledge, proper methodology, and practical experience. While many tools are capable of detecting wireless signals and hidden devices, understanding how to use them correctly and accurately locate the source of a signal is essential for successful detection.
+
+dB (decibel) is a measurement that you will often see in Wi‑Fi, Bluetooth, and RF detection tools. It indicates signal strength. For example, a signal level of -20 dB usually means you are very close to the source, while -90 dB indicates that the source is much farther away or the signal is very weak. As you move closer to a transmitting device, the dB value generally becomes less negative.
+
+For example, if a hidden camera is connected to Wi‑Fi, the signal strength will increase as you approach it. By monitoring the dB level, you can determine the direction of the signal and gradually locate the device.
+
+Using a combination of two or three tools, such as WiFi Analyzer, Fing, and Bug Hunter Pro, can be very effective. These tools help you identify signals, move closer to the source, and pinpoint the exact location of a hidden device.
+
+When you find an unknown electronic device, always ask the owner about it and determine its purpose. If the device does not belong to the owner or its purpose is unclear, document its location and characteristics before handling it. When physically inspecting or collecting an unknown device, wear gloves and follow your organization's security procedures.
