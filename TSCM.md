@@ -50,3 +50,4 @@ By using it as a signal source during controlled testing, we can observe how the
 I couldn't find any good resources on YouTube to learn how to use the equipment. Most videos only cover basic operation and don't provide much practical knowledge. So, I started reading the manuals. They turned out to be clear, informative, and easy to understand.
 
 Sometimes, LLMs struggle to explain things in a structured, educational way. They don't always provide a clear learning path or proper user guidance. However, the manuals explain the methodology behind each use case, including how to find hidden devices and detect different signals. What I particularly like is that each manual explains not only how to use the equipment, but also why each method works.
+
