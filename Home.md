@@ -4,7 +4,7 @@
 | [Open WebUI](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Open-WebUI) | [Proxmox VE](https://github.com/OxOO315732/scaling-octo-funicular/wiki/proxmox-ve) | [SIEM](https://github.com/OxOO315732/scaling-octo-funicular/wiki/SIEM) | [Apache APISIX]() | [Active Directory](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Active-Directory) |
 | [LM Studio]() | [Docker](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Docker) | [SOAR](https://github.com/OxOO315732/scaling-octo-funicular/wiki/SOAR) | [IDS]()  | [GitLab]() |
 | [Ollama]() | [VMware]() | [TSCM](https://github.com/OxOO315732/scaling-octo-funicular/wiki/TSCM) | [IPS]() | [GLPI]() | 
-| [LLM]() |  | [PAM]() | [OPNsense]() | [Windows Server]() |
+| [LLM]() | [Kubernetes]() | [PAM]() | [OPNsense]() | [Windows Server]() |
 | [RAG]() |  | [DLP]() | [IPFire]() | [Linux]() |
 |  |  | [XDR]() | [pfSense CE]() |  |
 |  |  | [EDR]() | [OpenWrt]() |  |
