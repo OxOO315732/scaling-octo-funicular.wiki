@@ -5,10 +5,11 @@
 | [LM Studio]() | [Docker](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Docker) | [SOAR](https://github.com/OxOO315732/scaling-octo-funicular/wiki/SOAR) | [IDS]()  | [GitLab]() |
 | [Ollama]() | [VMware]() | [TSCM](https://github.com/OxOO315732/scaling-octo-funicular/wiki/TSCM) | [IPS]() | [GLPI]() | 
 | [LLM]() | [Kubernetes]() | [PAM]() | [OPNsense]() | [Windows Server]() |
-| [RAG]() |  | [DLP]() | [IPFire]() | [Linux]() |
-|  |  | [XDR]() | [pfSense CE]() |  |
-|  |  | [EDR]() | [OpenWrt]() |  |
+| [RAG]() | [Terraform]() | [DLP]() | [IPFire]() | [Linux]() |
+|  |  | [XDR]() | [pfSense CE]() | [Zabbix]() |
+|  |  | [EDR]() | [OpenWrt]() | [Grafana]() |
 |  |  | [Antivirus](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Antivirus) |  |  |
+|  |  | [WAF]() |  |  |
  
 [Cybersecurity Governance, Risk Management & Compliance (GRC)](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Cybersecurity-Governance,-Risk-Management-&-Compliance-(GRC))
 
