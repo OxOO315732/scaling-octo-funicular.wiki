@@ -17,6 +17,7 @@ It supports hardware-assisted virtualization, which allows virtual machines to r
 * [Cluster Manager](https://pve.proxmox.com/pve-docs/chapter-pvecm.html)
 * [Proxmox Cluster File System (pmxcfs)](https://pve.proxmox.com/pve-docs/chapter-pmxcfs.html)
 * [Proxmox VE Storage](https://pve.proxmox.com/pve-docs/chapter-pvesm.html)
+* [Deploy Hyper-Converged Ceph Cluster](https://pve.proxmox.com/pve-docs/chapter-pveceph.html)
 
 ***
 
