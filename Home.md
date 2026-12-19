@@ -1,26 +1,39 @@
 
 | [Artificial Intelligence](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Artificial-Intelligence) | [Cloud Infrastructure](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Cloud-infrastructure) | [Information Security](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Information-Security) | Network Engineering | System Administration | DevOps & Automation | Database Management |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Open WebUI](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Open-WebUI) | [Proxmox VE](https://github.com/OxOO315732/scaling-octo-funicular/wiki/proxmox-ve) | [SIEM](https://github.com/OxOO315732/scaling-octo-funicular/wiki/SIEM) | [Apache APISIX]() | [Active Directory](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Active-Directory) |
-| [LM Studio]() | [Docker](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Docker) | [SOAR](https://github.com/OxOO315732/scaling-octo-funicular/wiki/SOAR) | [IDS]()  | [GitLab]() |
-| [Ollama]() | [VMware]() | [TSCM](https://github.com/OxOO315732/scaling-octo-funicular/wiki/TSCM) | [IPS]() | [GLPI]() | 
-| [LLM]() | [Kubernetes]() | [PAM]() | [OPNsense]() | [Windows Server]() |
-| [RAG]() | [Terraform]() | [DLP]() | [IPFire]() | [Linux]() |
-| vLLM | OpenStack | [XDR]() | [pfSense CE]() | [Zabbix]() |
-| Hugging Face | AWS | [EDR]() | [OpenWrt]() | [Grafana]() |
-| LangChain | Microsoft Azure | [Antivirus](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Antivirus) | [CCNA]() |  |
-| LlamaIndex | Google Cloud | [WAF]() | [CCNP]() |  |
-| AnythingLLM | Ansible | [ACS]() |  |  |
-| LocalAI | Packer |  |  |  |  |  |
-| LiteLLM | Helm |  |  |  |  |  |
-| ChromaDB | ArgoCD |  |  |  |  |  |
-| Qdrant | Rancher |  |  |  |  |  |
-| Milvus | Portainer |  |  |  |  |  |
-| Whisper | Harbor |  |  |  |  |  |
-| Stable Diffusion | MinIO |  |  |  |  |  |
-|  | Ceph |  |  |  |  |
-|  | Vagrant |  |  |  |  |
-|  | Cloudflare |  |  |  |  |
+| [Open WebUI](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Open-WebUI) | [Proxmox VE](https://github.com/OxOO315732/scaling-octo-funicular/wiki/proxmox-ve) | [SIEM](https://github.com/OxOO315732/scaling-octo-funicular/wiki/SIEM) | [Apache APISIX]() | [Active Directory](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Active-Directory) | Git | PostgreSQL |
+| [LM Studio]() | [Docker](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Docker) | [SOAR](https://github.com/OxOO315732/scaling-octo-funicular/wiki/SOAR) | [IDS]()  | [GitLab]() | GitHub | MySQL |
+| [Ollama]() | [VMware]() | [TSCM](https://github.com/OxOO315732/scaling-octo-funicular/wiki/TSCM) | [IPS]() | [GLPI]() | GitLab CI/CD | MariaDB |
+| [LLM]() | [Kubernetes]() | [PAM]() | [OPNsense]() | [Windows Server]() | Jenkins | Microsoft SQL Server |
+| [RAG]() | [Terraform]() | [DLP]() | [IPFire]() | [Linux]() | Ansible | Oracle Database |
+| vLLM | OpenStack | [XDR]() | [pfSense CE]() | [Zabbix]() | Terraform | MongoDB |
+| Hugging Face | AWS | [EDR]() | [OpenWrt]() | [Grafana]() | Pulumi | Redis |
+| LangChain | Microsoft Azure | [Antivirus](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Antivirus) | [CCNA]() | Ubuntu Server | Docker Compose | Elasticsearch |
+| LlamaIndex | Google Cloud | [WAF]() | [CCNP]() | Debian | Kubernetes | ClickHouse |
+| AnythingLLM | Ansible | [ACS]() | Cisco IOS | Red Hat Enterprise Linux | Helm | SQLite |
+| LocalAI | Packer | Wazuh | MikroTik RouterOS | AlmaLinux | ArgoCD | Apache Cassandra |
+| LiteLLM | Helm | Nessus | UniFi | Rocky Linux | SonarQube | pgAdmin |
+| ChromaDB | ArgoCD | OpenVAS | WireGuard | Proxmox Backup Server | Nexus Repository | phpMyAdmin |
+| Qdrant | Rancher | Greenbone | OpenVPN | Veeam | JFrog Artifactory |  |
+| Milvus | Portainer | Suricata | IPsec | BorgBackup |  |  |
+| Whisper | Harbor | Zeek | WireShark | Restic |  |  |
+| Stable Diffusion | MinIO | Snort | Nmap | Ansible |  |  |
+|  | Ceph | CrowdStrike | NetBox | PowerShell |  |
+|  | Vagrant | Microsoft Defender | LibreNMS | Cockpit |  |
+|  | Cloudflare | HashiCorp Vault | The Dude | Webmin |  |
+|  |  | Keycloak | FRRouting (FRR) | Samba |  |
+|  |  | FreeIPA | BIRD | FreeIPA |  |
+|  |  | YARA | FreeRADIUS | Microsoft Entra ID |  |
+|  |  | MITRE ATT&CK | Kea DHCP | WSUS |  |
+|  |  | OWASP | BIND9 | MDT |  |
+|  |  | Nmap | HAProxy | GLPI Agent |  |
+|  |  | Burp Suite | NGINX | Elasticsearch |  |
+|  |  | GRC | Keepalived | Netdata |  |
+|  |  | PKI | ZeroTier | Prometheus |  |
+|  |  | Zero Trust | Tailscale | Graylog |  |
+|  |  |  | VLAN | Loki |
+|  |  |  | BGP |  |
+|  |  |  | OSPF |  |
 
 [Cybersecurity Governance, Risk Management & Compliance (GRC)](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Cybersecurity-Governance,-Risk-Management-&-Compliance-(GRC))
 
