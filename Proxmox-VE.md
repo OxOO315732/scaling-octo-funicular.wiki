@@ -26,3 +26,7 @@ Commands
 | Command | Description | Links |
 | -------- | -------- | -------- | 
 | lscpu    | Display information about the CPU architecture | [link](https://man7.org/linux/man-pages/man1/lscpu.1.html)
+
+Useful links
+
+- [Qemu-guest-agent](https://pve.proxmox.com/wiki/Qemu-guest-agent)
