@@ -10,3 +10,4 @@
 - [ISO/IEC 2700X](https://github.com/OxOO315732/scaling-octo-funicular/wiki/ISO-IEC-2700X)
 - [PCI DSS](https://www.pcisecuritystandards.org/document_library/?utm_source=chatgpt.com)
 - [Law of the Republic of Kazakhstan "On Cybersecurity"](https://adilet.zan.kz/eng/docs/Z1500000418?utm_source=chatgpt.com)
+- [CobIT]()
