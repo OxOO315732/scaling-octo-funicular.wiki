@@ -1,17 +1,26 @@
 
-| [Artificial Intelligence](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Artificial-Intelligence) | [Cloud Infrastructure](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Cloud-infrastructure) | [Information Security](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Information-Security) | Network Engineering | System Administration |
-| --- | --- | --- | --- | --- |
+| [Artificial Intelligence](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Artificial-Intelligence) | [Cloud Infrastructure](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Cloud-infrastructure) | [Information Security](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Information-Security) | Network Engineering | System Administration | DevOps & Automation | Database Management |
+| --- | --- | --- | --- | --- | --- | --- |
 | [Open WebUI](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Open-WebUI) | [Proxmox VE](https://github.com/OxOO315732/scaling-octo-funicular/wiki/proxmox-ve) | [SIEM](https://github.com/OxOO315732/scaling-octo-funicular/wiki/SIEM) | [Apache APISIX]() | [Active Directory](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Active-Directory) |
 | [LM Studio]() | [Docker](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Docker) | [SOAR](https://github.com/OxOO315732/scaling-octo-funicular/wiki/SOAR) | [IDS]()  | [GitLab]() |
 | [Ollama]() | [VMware]() | [TSCM](https://github.com/OxOO315732/scaling-octo-funicular/wiki/TSCM) | [IPS]() | [GLPI]() | 
 | [LLM]() | [Kubernetes]() | [PAM]() | [OPNsense]() | [Windows Server]() |
 | [RAG]() | [Terraform]() | [DLP]() | [IPFire]() | [Linux]() |
-|  |  | [XDR]() | [pfSense CE]() | [Zabbix]() |
-|  |  | [EDR]() | [OpenWrt]() | [Grafana]() |
-|  |  | [Antivirus](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Antivirus) |  |  |
-|  |  | [WAF]() |  |  |
-|  |  | [ACS]() |  |  |
-
+| vLLM | OpenStack | [XDR]() | [pfSense CE]() | [Zabbix]() |
+| Hugging Face | AWS | [EDR]() | [OpenWrt]() | [Grafana]() |
+| LangChain | Microsoft Azure | [Antivirus](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Antivirus) | [CCNA]() |  |
+| LlamaIndex | Google Cloud | [WAF]() | [CCNP]() |  |
+| AnythingLLM | Ansible | [ACS]() |  |  |
+| LocalAI | Packer |  |  |  |  |  |
+| LiteLLM | Helm |  |  |  |  |  |
+| ChromaDB | ArgoCD |  |  |  |  |  |
+| Qdrant | Rancher |  |  |  |  |  |
+| Milvus | Portainer |  |  |  |  |  |
+| Whisper | Harbor |  |  |  |  |  |
+| Stable Diffusion | MinIO |  |  |  |  |  |
+|  | Ceph |  |  |  |  |
+|  | Vagrant |  |  |  |  |
+|  | Cloudflare |  |  |  |  |
 
 [Cybersecurity Governance, Risk Management & Compliance (GRC)](https://github.com/OxOO315732/scaling-octo-funicular/wiki/Cybersecurity-Governance,-Risk-Management-&-Compliance-(GRC))
 
