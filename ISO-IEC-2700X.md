@@ -5,3 +5,4 @@ This isn't technical, but it concerns information security standards. Without un
 | Standard | Subject | Links |
 | --- | --- | --- |
 | ISO 27000 | ISMS overview and vocabulary | [ISO 27000](https://www.iso.org/search.html?q=ISO%2FIEC+27000&utm_source=chatgpt.com) |
+| ISO 27001 | Информационная безопасность, кибербезопасность и защита персональных данных – Системы менеджмента информационной безопасности – Требования |  |
