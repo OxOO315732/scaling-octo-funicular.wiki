@@ -44,5 +44,5 @@ Each project focuses on practical applications, industry standards, and solution
 
 | Title | Description |
 | --- | --- |
-|  | |
+| [usb_kitty]() | A portable system auditing tool designed to collect and review endpoint information. The script can be stored and executed directly from a USB drive without requiring an internet connection. |
 | [Enterprise AI Security Gateway](https://github.com/OxOO315732/psychic-octo-invention) | A centralized and secure AI platform that provides employees with access to multiple AI models through Open WebUI. All requests are routed through Apache APISIX, where traffic is monitored and sensitive information is detected and masked to prevent corporate data leakage while enabling safe AI adoption. |
