@@ -1,1 +1,1 @@
-[CompTIA N10‐009 Network+](https://www.youtube.com/watch?v=k7IOn3TiUc8&list=PLG49S3nxzAnl_tQe3kvnmeMid0mjF8Le8)
+[CompTIA N10‐009 Network+](https://github.com/OxOO315732/scaling-octo-funicular/wiki/CompTIA-N10%E2%80%90009-Network)
