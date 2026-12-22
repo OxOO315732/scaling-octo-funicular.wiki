@@ -44,4 +44,5 @@ Each project focuses on practical applications, industry standards, and solution
 
 | Title | Description |
 | --- | --- |
+|  | |
 | [Enterprise AI Security Gateway](https://github.com/OxOO315732/psychic-octo-invention) | A centralized and secure AI platform that provides employees with access to multiple AI models through Open WebUI. All requests are routed through Apache APISIX, where traffic is monitored and sensitive information is detected and masked to prevent corporate data leakage while enabling safe AI adoption. |
