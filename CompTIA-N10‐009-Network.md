@@ -2,3 +2,4 @@
 2. [ Understanding the OSI Model - CompTIA Network+ N10-009 - 1.1 ](https://www.youtube.com/watch?v=AYgXr1dynKU&list=PLG49S3nxzAnl_tQe3kvnmeMid0mjF8Le8&index=2)
 3. [ Networking Devices - CompTIA Network+ N10-009 - 1.2 ](https://www.youtube.com/watch?v=iqjj4ZSPV08&list=PLG49S3nxzAnl_tQe3kvnmeMid0mjF8Le8&index=3)
 4. [ Networking Functions - CompTIA Network+ N10-009 - 1.2 ](https://www.youtube.com/watch?v=9uDpWfMbAdQ&list=PLG49S3nxzAnl_tQe3kvnmeMid0mjF8Le8&index=4)
+5. [ Designing the Cloud - CompTIA Network+ N10-009 - 1.3 ](https://www.youtube.com/watch?v=HzF7sg6Nx0c&list=PLG49S3nxzAnl_tQe3kvnmeMid0mjF8Le8&index=5)
