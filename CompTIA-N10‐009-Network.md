@@ -15,3 +15,4 @@
 15. [ Network Transceivers - CompTIA Network+ N10-009 - 1.5 ](https://www.youtube.com/watch?v=0aMmwkiuT0o)
 16. [ Fiber Connectors - CompTIA Network+ N10-009 - 1.5 ](https://www.youtube.com/watch?v=PNoqhs5QvFw)
 17. [ Copper Connectors - CompTIA Network+ N10-009 - 1.5 ](https://www.youtube.com/watch?v=Ca6rzoQm15w)
+18. [ Network Topologies - CompTIA Network+ N10-009 - 1.6 ](https://www.youtube.com/watch?v=3ARTjvpZCoQ)
