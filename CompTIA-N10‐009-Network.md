@@ -9,3 +9,4 @@
 9. [ Other Useful Protocols - CompTIA Network+ N10-009 - 1.4 ](https://www.youtube.com/watch?v=5BahWbszVAY)
 10. [ Network Communication - CompTIA Network+ N10-009 - 1.4 ](https://www.youtube.com/watch?v=9Vx-awO6qfc)
 11. [ Wireless Networking - CompTIA Network+ N10-009 - 1.5 ](https://www.youtube.com/watch?v=NeTwL-040ds)
+12. [ Ethernet Standards - CompTIA Network+ N10-009 - 1.5 ](https://www.youtube.com/watch?v=BxpRuARS56g)
