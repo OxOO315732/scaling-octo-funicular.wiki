@@ -7,3 +7,4 @@
 7. [ Introduction to IP - CompTIA Network+ N10-009 - 1.4 ](https://www.youtube.com/watch?v=ueth6WvFVMU)
 8. [ Common Ports - CompTIA Network+ N10-009 - 1.4 ](https://www.youtube.com/watch?v=jX1pobYmZdE)
 9. [ Other Useful Protocols - CompTIA Network+ N10-009 - 1.4 ](https://www.youtube.com/watch?v=5BahWbszVAY)
+10. [ Network Communication - CompTIA Network+ N10-009 - 1.4 ](https://www.youtube.com/watch?v=9Vx-awO6qfc)
