@@ -6,3 +6,4 @@
 6. [ Cloud Models - CompTIA Network+ N10-009 - 1.3 ](https://www.youtube.com/watch?v=wI2x6eGF1Yg)
 7. [ Introduction to IP - CompTIA Network+ N10-009 - 1.4 ](https://www.youtube.com/watch?v=ueth6WvFVMU)
 8. [ Common Ports - CompTIA Network+ N10-009 - 1.4 ](https://www.youtube.com/watch?v=jX1pobYmZdE)
+9. [ Other Useful Protocols - CompTIA Network+ N10-009 - 1.4 ](https://www.youtube.com/watch?v=5BahWbszVAY)
