@@ -19,3 +19,4 @@
 19. [ Network Architectures - CompTIA Network+ N10-009 - 1.6 ](https://www.youtube.com/watch?v=vVEL1LokboE)
 20. [ Binary Math - CompTIA Network+ N10-009 - 1.7 ](https://www.youtube.com/watch?v=94dcHJfEAIo)
 21. [ IPv4 Addressing - CompTIA Network+ N10-009 - 1.7 ](https://www.youtube.com/watch?v=JNNcyZ_VE2A)
+22. [ Classful Subnetting - CompTIA Network+ N10-009 - 1.7 ](https://www.youtube.com/watch?v=XVIOtj-Z9m0)
