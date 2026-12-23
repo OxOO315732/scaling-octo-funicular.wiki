@@ -12,3 +12,4 @@
 12. [ Ethernet Standards - CompTIA Network+ N10-009 - 1.5 ](https://www.youtube.com/watch?v=BxpRuARS56g)
 13. [ Optical Fiber - CompTIA Network+ N10-009 - 1.5 ](https://www.youtube.com/watch?v=qLsNZSaj35E)
 14. [ Copper Cabling - CompTIA Network+ N10-009 - 1.5 ](https://www.youtube.com/watch?v=zoefzxHIfPc)
+15. [ Network Transceivers - CompTIA Network+ N10-009 - 1.5 ](https://www.youtube.com/watch?v=0aMmwkiuT0o)
