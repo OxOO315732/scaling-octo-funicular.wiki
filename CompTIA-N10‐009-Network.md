@@ -22,3 +22,4 @@
 22. [ Classful Subnetting - CompTIA Network+ N10-009 - 1.7 ](https://www.youtube.com/watch?v=XVIOtj-Z9m0)
 23. [ IPv4 Subnet Masks - CompTIA Network+ N10-009 - 1.7 ](https://www.youtube.com/watch?v=p5NJ5Jt6oJo)
 24. [ Calculating IPv4 Subnets and Hosts - CompTIA Network+ N10-009 - 1.7 ](https://www.youtube.com/watch?v=cYQOMifDlKI)
+25. [ Magic Number Subnetting - CompTIA Network+ N10-009 - 1.7 ](https://www.youtube.com/watch?v=P1ROXMLjL04)
