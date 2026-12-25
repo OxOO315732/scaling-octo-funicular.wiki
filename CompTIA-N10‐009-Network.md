@@ -25,3 +25,4 @@
 25. [ Magic Number Subnetting - CompTIA Network+ N10-009 - 1.7 ](https://www.youtube.com/watch?v=P1ROXMLjL04)
 26. [ Seven Second Subnetting - CompTIA Network+ N10-009 - 1.7 ](https://www.youtube.com/watch?v=I3LBYMXBhus)
 27. [ Software Defined Networking - CompTIA Network+ N10-009 - 1.8 ](https://www.youtube.com/watch?v=A6tPNGEfOzc)
+28. [ Virtual Extensible LAN - CompTIA Network+ N10-009 - 1.8 ](https://www.youtube.com/watch?v=eBhqN6d6lRU)
