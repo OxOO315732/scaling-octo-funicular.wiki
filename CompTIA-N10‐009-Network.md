@@ -28,3 +28,4 @@
 27. [ Software Defined Networking - CompTIA Network+ N10-009 - 1.8 ](https://www.youtube.com/watch?v=A6tPNGEfOzc)
 28. [ Virtual Extensible LAN - CompTIA Network+ N10-009 - 1.8 ](https://www.youtube.com/watch?v=eBhqN6d6lRU)
 29. [ Zero Trust - CompTIA Network+ N10-009 - 1.8 ](https://www.youtube.com/watch?v=jlMwWL4yalM)
+30. [ Infrastructure as Code - CompTIA Network+ N10-009 - 1.8 ](https://www.youtube.com/watch?v=n6jIaKWixF4)
