@@ -16,6 +16,7 @@
 16. [ Fiber Connectors - CompTIA Network+ N10-009 - 1.5 ](https://www.youtube.com/watch?v=PNoqhs5QvFw)
 17. [ Copper Connectors - CompTIA Network+ N10-009 - 1.5 ](https://www.youtube.com/watch?v=Ca6rzoQm15w)
 18. [ Network Topologies - CompTIA Network+ N10-009 - 1.6 ](https://www.youtube.com/watch?v=3ARTjvpZCoQ)
+19. [ Infrastructure as Code - CompTIA Network+ N10-009 - 1.8 ](https://www.youtube.com/watch?v=n6jIaKWixF4)
 19. [ Network Architectures - CompTIA Network+ N10-009 - 1.6 ](https://www.youtube.com/watch?v=vVEL1LokboE)
 20. [ Binary Math - CompTIA Network+ N10-009 - 1.7 ](https://www.youtube.com/watch?v=94dcHJfEAIo)
 21. [ IPv4 Addressing - CompTIA Network+ N10-009 - 1.7 ](https://www.youtube.com/watch?v=JNNcyZ_VE2A)
